@@ -88,21 +88,21 @@ const filmes = [
     titulo: "O TRABALHO DOS 5 MINUTOS (PARTE 1)",
     ano: "2026",
     sinopse: "Quando as professoras Sheyla e Gabriela lançam um desafiador trabalho de artes e cinema, o Time 8+ entra em estado de emergência criativa. Determinados a entregar a obra-prima perfeita, os integrantes precisam se contorcer entre prazos apertados, ideias absurdas, danças misteriosas e até assassinatos de baixo orçamento. Em meio a esse caos digno de bastidores de Hollywood, o grupo logo descobre que concluir o projeto será muito mais difícil do que imaginavam.",
-    elenco: ["Andrey Vieira, Matheus Thiago, Gabriel Vitor, Samuel Erivaldo, Jayden Gabrielly, Saulo Bizerril, Thales Henry, Henrique Samuel, Gabriel Primo, Gabriela Saldanha.."],
+    elenco: ["Andrey Vieira, Matheus Thiago, Jayden Gabrielly, Saulo Bizerril, Thales Henry, Henrique Samuel, Gabriel Primo, Gabriela Saldanha.."],
     poster: "imagens/OTD5MP1.png"
   },
   {
     titulo: "O TRABALHO DOS 5 MINUTOS (PARTE 2)",
     ano: "2026",
     sinopse: "Depois de levar as ideias ao limite do absurdo, o Time 8+ mergulha em um cenário criativo ainda mais apertado e fora de controle. Na reta final do projeto, a equipe precisa sobreviver a noticiários perturbadores, animais fantásticos — e visivelmente estressados —, plot twists inexplicáveis e até discursos históricos da Dilma. Sem saída e abraçando o caos de vez, o grupo adota o lema máximo de Karol Conká: já que é pra tombar, tombei!",
-    elenco: ["Andrey Vieira, Matheus Thiago, Gabriel Vitor, Samuel Erivaldo, Jayden Gabrielly, Sheyla Mafra, Saulo Bizerril, Thales Henry, Henrique Samuel, Gabriel Primo, Gabriela Saldanha.."],
+    elenco: ["Andrey Vieira, Matheus Thiago, Jayden Gabrielly, Sheyla Mafra, Saulo Bizerril, Thales Henry, Henrique Samuel, Gabriel Primo, Gabriela Saldanha.."],
     poster: "imagens/OTD5MP2.png"
   },
   {
     titulo: "???",
-    ano: "2026",
+    ano: "2027",
     sinopse: "Em desenvolvimento. Programado para ser lançado na segunda ida pro sítio",
-    elenco: ["Andrey Vieira, Matheus Thiago, Gabriel Vitor, Samuel Erivaldo, Artur Coelho, resto em discussão.."],
+    elenco: ["Andrey Vieira, Matheus Thiago, Gabriel Vitor, Samuel Erivaldo, Artur Coelho, Sílvio Romero, Maria Cecília, Juh Caldas, Richardsson Silva, Laura Linck, Ruth Rayane.."],
     poster: "imagens/PAGSUR.png"
   },
 ];
