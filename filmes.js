@@ -58,7 +58,7 @@ const filmes = [
   {
     titulo: "N1",
     ano: "2025",
-    sinopse: "Entre AFTS 1 e N1, o ETE entrou num período que ninguém gosta de comentar. Gabriel Vitor e Matheus Tiago mostram o que realmente aconteceu nesse intervalo.",
+    sinopse: "Entre AFTS 1 e N1, o ETE entrou num período que ninguém gosta de comentar. Gabriel Vitor e Matheus Thiago mostram o que realmente aconteceu nesse intervalo.",
     elenco: ["Matheus Thiago", "Gabriel Vitor", "Renato Marques", "Judith Butler", "Tobin Bell"],
     poster: "imagens/N1.png"
   },
