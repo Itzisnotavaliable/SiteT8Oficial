@@ -108,8 +108,8 @@ const filmes = [
   {
     titulo: "The First Of Nós",
     ano: "2026",
-    sinopse: "Em desenvolvimento. Programado para ser lançado na segunda ida pro sítio",
+    sinopse: "Após caírem 'acidentalmente' na unidade liminar da IKEA, Rip_Ninjudo e Chaos precisaram se desdobrar para garantir a sobrevivência da vida humana. Dito isso, até onde será que os muros vão aguentar?",
     elenco: ["Andrey Vieira, Matheus Thiago"],
-    poster: "imagens/PAGSUR.png"
+    poster: "imagens/TFON.png"
   },
 ];
