@@ -105,4 +105,11 @@ const filmes = [
     elenco: ["Andrey Vieira, Matheus Thiago, Gabriel Vitor, Samuel Erivaldo, Artur Coelho, Sílvio Romero, Maria Cecília, Juh Caldas, Richardsson Silva, Laura Linck, Ruth Rayane.."],
     poster: "imagens/PAGSUR.png"
   },
+  {
+    titulo: "The First Of Nós",
+    ano: "2026",
+    sinopse: "Em desenvolvimento. Programado para ser lançado na segunda ida pro sítio",
+    elenco: ["Andrey Vieira, Matheus Thiago"],
+    poster: "imagens/PAGSUR.png"
+  },
 ];
